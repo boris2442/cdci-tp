@@ -1,0 +1,6 @@
+cat <<'EOF' > README.md
+# Guide du club
+Le club se réunit chaque mercredi.
+EOF
+
+printf 'Salle A\n' > salle.txt
